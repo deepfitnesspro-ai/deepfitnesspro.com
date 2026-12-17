@@ -1,0 +1,1182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deep Fitness | Personal Training & Nutrition in Gurgaon</title>
+<meta name="description" content="Personal training, nutrition and fitness transformation by Deep Fitness. Home, society gym and private gym training in Gurgaon, plus online coaching.">
+
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --black:#101214;
+  --dark:#1b1f22;
+  --orange:#f28c28;
+  --white:#ffffff;
+  --grey:#aeb5b9;
+}
+* {box-sizing:border-box;margin:0;padding:0}
+html {scroll-behavior:smooth}
+body {
+  background:var(--black);
+  color:var(--white);
+  font-family:'DM Sans',sans-serif;
+  line-height:1.6;
+}
+a {color:inherit;text-decoration:none}
+.accent {color:var(--orange)}
+section[id] {scroll-margin-top:68px}
+.tag {
+  color:var(--orange);
+  font-size:13px;
+  font-weight:bold;
+  letter-spacing:3px;
+}
+.btn {
+  display:inline-block;
+  padding:15px 25px;
+  background:var(--orange);
+  color:#111;
+  font-weight:700;
+  font-size:12px;
+  letter-spacing:1px;
+  border:0;
+  cursor:pointer;
+}
+:focus-visible {outline:3px solid var(--orange);outline-offset:3px}
+
+/* ---------- Header ---------- */
+header {
+  background:#101214;
+  border-bottom:1px solid #303438;
+  position:sticky;
+  top:0;
+  z-index:10;
+  padding:20px 7%;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+.logo {font-size:22px;font-weight:700;letter-spacing:2px}
+nav {display:flex;align-items:center;gap:25px}
+nav a {font-size:13px;color:#ddd}
+nav a:hover {color:var(--orange)}
+nav a.btn {color:#111}
+.menu {display:none;background:none;color:white;border:0;font-size:25px}
+
+/* ---------- 1. Home ---------- */
+.hero {
+  min-height:650px;
+  padding:110px 7%;
+  display:flex;
+  align-items:center;
+  background:
+  linear-gradient(90deg,#101214 20%,#101214d9 55%,#10121480),
+  url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1800') center/cover;
+}
+.hero-content {max-width:720px}
+.eyebrow {color:var(--orange);letter-spacing:3px;font-size:12px}
+.hero h1 {
+  font-family:'Oswald',sans-serif;
+  font-size:clamp(55px,8vw,95px);
+  line-height:1.05;
+  margin:25px 0;
+}
+.hero p {color:#ddd;font-size:17px;max-width:530px;margin-bottom:30px}
+
+/* ---------- 2. About (founder) ---------- */
+.founder-section {
+  background:#101010;
+  color:#ffffff;
+  padding:90px 7%;
+}
+.founder-container {
+  max-width:1200px;
+  margin:auto;
+  display:grid;
+  grid-template-columns:0.85fr 1.15fr;
+  gap:65px;
+  align-items:center;
+}
+.founder-image {position:relative}
+.founder-image img {
+  display:block;
+  width:100%;
+  height:600px;
+  object-fit:cover;
+  border-radius:12px;
+  background:#252525;
+}
+.experience-badge {
+  position:absolute;
+  bottom:25px;
+  left:-20px;
+  background:var(--orange);
+  color:#111;
+  padding:20px 28px;
+  border-radius:8px;
+}
+.experience-badge h3 {
+  font-family:'Oswald',sans-serif;
+  font-size:36px;
+  margin:0;
+  color:#111;
+}
+.experience-badge p {margin:5px 0 0;font-size:13px;font-weight:600;color:#111}
+.founder-content h2 {
+  font-family:'Oswald',sans-serif;
+  font-size:52px;
+  margin:15px 0 8px;
+  font-weight:700;
+  text-transform:uppercase;
+}
+.founder-content h3 {font-size:17px;color:var(--orange);margin-bottom:22px}
+.founder-content p {color:#cccccc;font-size:15px;line-height:1.8}
+.founder-content p + p {margin-top:14px}
+.sub-heading {
+  font-family:'Oswald',sans-serif;
+  margin-top:30px;
+  color:#ffffff !important;
+  font-size:17px !important;
+  letter-spacing:1.5px;
+  font-weight:600;
+}
+.specialization-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px;
+}
+.specialization-grid div {
+  background:#202020;
+  border-left:3px solid var(--orange);
+  padding:14px;
+  font-size:13px;
+  color:#eeeeee;
+  border-radius:4px;
+}
+.qualification-list {
+  padding-left:20px;
+  color:#cccccc;
+  line-height:2;
+  font-size:14px;
+}
+.qualification-list li::marker {color:var(--orange)}
+.philosophy {
+  margin-top:30px;
+  padding:22px;
+  background:#1d1d1d;
+  border-radius:8px;
+  border-bottom:3px solid var(--orange);
+}
+.philosophy h3 {
+  margin-top:0;
+  font-family:'Oswald',sans-serif;
+  color:#ffffff;
+  letter-spacing:1.5px;
+}
+.founder-tagline {
+  color:var(--orange);
+  font-family:'Oswald',sans-serif;
+  font-size:22px;
+  font-weight:600;
+  margin:25px 0;
+}
+.founder-btn {
+  display:inline-block;
+  background:var(--orange);
+  color:#111111;
+  padding:16px 25px;
+  font-size:13px;
+  font-weight:bold;
+  border-radius:5px;
+  transition:0.3s;
+}
+.founder-btn:hover {background:#ffffff;color:#111111}
+
+/* ---------- 3. Services ---------- */
+.services-section {
+  background:#0b0b0b;
+  color:#ffffff;
+  padding:90px 6%;
+}
+.services-container {max-width:1250px;margin:auto}
+.services-heading {
+  text-align:center;
+  max-width:720px;
+  margin:0 auto 55px;
+}
+.services-heading h2 {
+  font-family:'Oswald',sans-serif;
+  font-size:46px;
+  margin:15px 0;
+  font-weight:700;
+  text-transform:uppercase;
+}
+.services-heading h2 span {color:var(--orange)}
+.services-heading p {color:#cccccc;font-size:17px;line-height:1.6}
+.services-heading .services-intro {font-size:14px;color:#999999}
+.services-grid {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:25px;
+}
+.service-card {
+  background:#151515;
+  border:1px solid #292929;
+  padding:35px;
+  border-radius:14px;
+  position:relative;
+  transition:0.3s ease;
+}
+.service-card:hover {
+  transform:translateY(-7px);
+  border-color:var(--orange);
+  box-shadow:0 12px 35px rgba(242,140,40,0.12);
+}
+.service-number {
+  position:absolute;
+  right:25px;
+  top:20px;
+  font-size:32px;
+  font-weight:800;
+  color:#303030;
+}
+.service-icon {font-size:38px;margin-bottom:20px}
+.service-card h3 {
+  font-family:'Oswald',sans-serif;
+  font-size:25px;
+  line-height:1.35;
+  margin:0 0 15px;
+  color:#ffffff;
+  font-weight:600;
+}
+.service-card p {color:#aaaaaa;font-size:14px;line-height:1.8}
+.service-card ul {padding-left:20px;margin:22px 0}
+.service-card li {color:#dddddd;margin-bottom:12px;font-size:14px}
+.service-card li::marker {color:var(--orange)}
+.service-card .service-note {
+  font-size:12px;
+  color:#8c9397;
+  margin-bottom:22px;
+}
+.service-btn {
+  display:inline-block;
+  background:var(--orange);
+  color:#111111;
+  padding:13px 20px;
+  border-radius:6px;
+  font-size:13px;
+  font-weight:bold;
+  transition:0.3s;
+}
+.service-btn:hover {background:#ffffff;color:#111111}
+
+/* ---------- 4. Training ---------- */
+.how-we-train {
+  padding:70px 7%;
+  background:#101010;
+  color:#ffffff;
+}
+.section-header {
+  text-align:center;
+  max-width:850px;
+  margin:0 auto 45px;
+}
+.subtitle {color:var(--orange);font-weight:bold;letter-spacing:3px}
+.section-header h2,
+.service-areas h2 {
+  font-family:'Oswald',sans-serif;
+  font-size:42px;
+  font-weight:700;
+  margin:15px 0;
+}
+.section-header h3,
+.service-areas h3 {font-size:21px}
+.section-header p,
+.training-card p,
+.service-areas p,
+.training-cta p {color:#bbbbbb;line-height:1.7}
+.training-options {
+  max-width:1200px;
+  margin:0 auto;
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:25px;
+}
+.training-card {
+  background:#1c1c1c;
+  border:1px solid #333;
+  border-radius:12px;
+  overflow:hidden;
+  padding-bottom:25px;
+  transition:0.3s;
+}
+.training-card:hover {transform:translateY(-8px);border-color:var(--orange)}
+.training-card img {
+  display:block;
+  width:100%;
+  height:230px;
+  object-fit:cover;
+  background:#252525;
+}
+.training-card h3,
+.training-card p,
+.training-card ul {margin-left:22px;margin-right:22px}
+.training-card h3 {
+  font-family:'Oswald',sans-serif;
+  color:var(--orange);
+  font-size:24px;
+  font-weight:600;
+  margin-top:22px;
+  margin-bottom:8px;
+}
+.training-card ul {
+  padding-left:20px;
+  color:#eeeeee;
+  line-height:2;
+  margin-top:14px;
+}
+.training-card li::marker {color:var(--orange)}
+.service-areas {
+  max-width:1200px;
+  margin:75px auto 0;
+  text-align:center;
+  padding:45px 20px;
+  background:#1c1c1c;
+  border-radius:12px;
+}
+.locations {
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:12px;
+  margin:25px 0;
+}
+.locations span {
+  background:#292929;
+  color:var(--orange);
+  border:1px solid var(--orange);
+  padding:12px 20px;
+  border-radius:30px;
+}
+.availability {font-size:13px}
+.training-cta {text-align:center;padding:65px 15px 20px}
+.training-cta h2 {
+  font-family:'Oswald',sans-serif;
+  font-size:34px;
+  font-weight:700;
+}
+.training-cta a {
+  display:inline-block;
+  background:var(--orange);
+  color:#111111;
+  padding:16px 30px;
+  border-radius:5px;
+  font-weight:bold;
+  margin:20px 0;
+}
+.training-cta a:hover {background:#ffffff}
+.training-cta h4 {color:var(--orange)}
+
+/* ---------- 5. Reviews ---------- */
+.reviews-section {
+  background:#0b0b0b;
+  padding:90px 6%;
+}
+.rv-container {max-width:1100px;margin:auto;text-align:center}
+.reviews-section h2 {
+  font-family:'Oswald',sans-serif;
+  font-size:46px;
+  font-weight:700;
+  text-transform:uppercase;
+  margin:15px 0 35px;
+}
+.reviews-section h2 span {color:var(--orange)}
+.rv-empty {
+  max-width:680px;
+  margin:auto;
+  background:#151515;
+  border:1px solid #292929;
+  border-radius:14px;
+  padding:38px 30px;
+}
+.rv-empty h3 {
+  font-family:'Oswald',sans-serif;
+  font-size:26px;
+  font-weight:600;
+  margin-bottom:12px;
+}
+.rv-empty p {color:#aaaaaa;margin-bottom:26px}
+.rv-grid {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:20px;
+  text-align:left;
+}
+.rv-card {
+  background:#202529;
+  padding:30px;
+  border:1px solid #343a3e;
+  border-radius:12px;
+}
+.rv-card .stars {color:var(--orange);letter-spacing:3px}
+.rv-card p {margin:15px 0;color:#ddd}
+.rv-card small {color:var(--grey)}
+
+/* ---------- 6. Contact & free trial ---------- */
+.df-contact {
+  background:#101010;
+  color:#fff;
+  padding:90px 20px;
+}
+.df-container {max-width:1150px;margin:auto}
+.df-heading {
+  text-align:center;
+  max-width:720px;
+  margin:0 auto 55px;
+}
+.df-tag {
+  color:var(--orange);
+  font-size:12px;
+  font-weight:800;
+  letter-spacing:2px;
+}
+.df-heading h2 {
+  font-family:'Oswald',sans-serif;
+  font-size:clamp(38px,5vw,60px);
+  font-weight:700;
+  text-transform:uppercase;
+  line-height:1.1;
+  margin:18px 0;
+}
+.df-heading h2 span {color:var(--orange)}
+.df-heading p, .df-contact-info p {color:#aaa;line-height:1.8}
+.df-contact-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:55px;
+  align-items:start;
+}
+.df-contact-info h3 {
+  font-family:'Oswald',sans-serif;
+  font-size:36px;
+  font-weight:600;
+  line-height:1.3;
+  margin:20px 0 35px;
+}
+.df-benefit {display:flex;gap:18px;margin:28px 0}
+.df-benefit > span {
+  color:var(--orange);
+  font-family:'Oswald',sans-serif;
+  font-size:22px;
+  font-weight:bold;
+}
+.df-benefit h4 {margin:0 0 8px;font-size:17px}
+.df-benefit p {margin:0;font-size:14px}
+.df-contact-details {
+  border-top:1px solid #333;
+  margin-top:35px;
+  padding-top:15px;
+}
+.df-contact-details p {font-size:14px}
+.df-form-card {
+  background:#1b1b1b;
+  border:1px solid #333;
+  border-radius:16px;
+  padding:32px;
+}
+.df-form-heading h3 {
+  font-family:'Oswald',sans-serif;
+  font-size:30px;
+  font-weight:600;
+  margin:12px 0;
+}
+.df-form-heading p {color:#aaa;font-size:14px;margin-bottom:28px}
+.df-form-card label:not(.df-consent) {
+  display:block;
+  font-size:13px;
+  font-weight:bold;
+  margin:18px 0 8px;
+}
+.df-form-card input:not([type="checkbox"]),
+.df-form-card select {
+  width:100%;
+  padding:14px;
+  background:#101010;
+  color:#fff;
+  border:1px solid #444;
+  border-radius:7px;
+  outline:none;
+  box-sizing:border-box;
+  font:14px 'DM Sans',sans-serif;
+}
+.df-form-card input:focus,
+.df-form-card select:focus {border-color:var(--orange)}
+.df-consent {
+  display:flex;
+  gap:10px;
+  align-items:flex-start;
+  color:#aaa;
+  font-size:12px;
+  line-height:1.5;
+  margin:20px 0;
+}
+.df-consent input {margin-top:3px}
+.df-error {color:#ff8a7a;font-size:13px;min-height:20px;margin-bottom:10px}
+.df-submit {
+  width:100%;
+  padding:16px;
+  border:none;
+  border-radius:7px;
+  background:var(--orange);
+  color:#111;
+  font-size:14px;
+  font-weight:800;
+  cursor:pointer;
+  transition:.3s;
+}
+.df-submit:hover {background:#fff}
+.df-secure {
+  color:#888;
+  font-size:11px;
+  text-align:center;
+  margin-bottom:0;
+  margin-top:12px;
+}
+.df-direct {
+  margin-top:65px;
+  padding:30px;
+  border:1px solid #333;
+  border-radius:12px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:25px;
+}
+.df-direct h3 {
+  font-family:'Oswald',sans-serif;
+  font-size:24px;
+  font-weight:600;
+  margin:0 0 8px;
+}
+.df-direct p {color:#aaa;margin:0}
+.df-direct-buttons {display:flex;gap:12px;flex-wrap:wrap}
+.df-direct-buttons a {
+  padding:14px 22px;
+  border-radius:7px;
+  font-weight:bold;
+  font-size:13px;
+}
+.df-whatsapp {background:#25D366;color:#071b0d}
+.df-call {background:var(--orange);color:#111}
+
+/* ---------- Footer ---------- */
+footer {
+  padding:40px 7%;
+  border-top:1px solid #343a3e;
+  text-align:center;
+  color:var(--grey);
+}
+footer .logo {color:white;margin-bottom:12px}
+
+/* ---------- Responsive ---------- */
+@media(max-width:850px) {
+  nav {gap:12px}
+}
+@media(max-width:768px) {
+  .founder-section {padding:55px 6%}
+  .founder-container {grid-template-columns:1fr;gap:35px}
+  .founder-image img {height:420px}
+  .founder-content h2 {font-size:38px}
+  .specialization-grid {grid-template-columns:1fr}
+  .experience-badge {left:10px}
+
+  .services-section {padding:65px 5%}
+  .services-heading h2 {font-size:36px}
+  .services-grid {grid-template-columns:1fr}
+  .service-card {padding:27px}
+
+  .training-options {grid-template-columns:1fr}
+  .section-header h2,
+  .service-areas h2 {font-size:31px}
+  .training-cta h2 {font-size:27px}
+
+  .reviews-section {padding:65px 5%}
+  .reviews-section h2 {font-size:36px}
+  .rv-grid {grid-template-columns:1fr}
+
+  .df-contact {padding:60px 16px}
+  .df-contact-grid {grid-template-columns:1fr;gap:35px}
+  .df-form-card {padding:22px}
+  .df-direct {flex-direction:column;align-items:flex-start}
+  .df-direct-buttons {width:100%}
+  .df-direct-buttons a {flex:1;text-align:center}
+}
+@media(max-width:600px) {
+  header {padding:15px 6%}
+  .menu {display:block}
+  nav {
+    display:none;
+    position:absolute;
+    top:65px;
+    left:0;
+    right:0;
+    padding:25px;
+    background:#191d20;
+    flex-direction:column;
+  }
+  nav.active {display:flex}
+  .hero {padding:90px 7%;min-height:570px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <a class="logo" href="#home">DEEP <span class="accent">FITNESS</span></a>
+  <button class="menu" onclick="toggleMenu()" aria-label="Menu">☰</button>
+  <nav id="nav">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#training">Training</a>
+    <a href="#reviews">Reviews</a>
+    <a class="btn" href="#contact">FREE CONSULTATION</a>
+  </nav>
+</header>
+
+<main>
+
+<!-- ==================== 1. HOME ==================== -->
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="eyebrow">PERSONAL TRAINING • NUTRITION • FITNESS</div>
+    <h1>BUILT STRONGER.<br><span class="accent">LIVE BETTER.</span></h1>
+    <p>Your fitness journey deserves expert guidance.
+    Build strength, lose fat and transform your lifestyle
+    with personalised training and nutrition.</p>
+    <a class="btn" href="#contact">BOOK FREE CONSULTATION ↗</a>
+  </div>
+</section>
+
+<!-- ==================== 2. ABOUT ==================== -->
+<section class="founder-section" id="about">
+  <div class="founder-container">
+
+    <div class="founder-image">
+      <!-- Photo: images/deepak-founder.jpg -->
+      <img
+        src="images/deepak-founder.jpg"
+        alt="Deepak Jakhar - Founder of Deep Fitness"
+        onerror="this.style.visibility='hidden'"
+      />
+      <div class="experience-badge">
+        <h3>5+</h3>
+        <p>Years of Experience</p>
+      </div>
+    </div>
+
+    <div class="founder-content">
+      <span class="tag">MEET OUR FOUNDER</span>
+
+      <h2>Deepak Jakhar</h2>
+      <h3>Founder | Personal Fitness Trainer | Nutritionist</h3>
+
+      <p class="founder-intro">
+        With over 5 years of experience in the fitness industry,
+        I am passionate about helping people transform their bodies,
+        improve their health and build sustainable fitness habits.
+      </p>
+
+      <p>
+        My approach combines structured personal training, strength
+        and conditioning, functional fitness and practical nutrition
+        guidance to deliver personalized fitness solutions.
+      </p>
+
+      <h3 class="sub-heading">MY SPECIALIZATIONS</h3>
+
+      <div class="specialization-grid">
+        <div>Weight Loss & Belly Fat Management</div>
+        <div>Muscle Building & Body Transformation</div>
+        <div>Personal Training</div>
+        <div>Strength & Conditioning</div>
+        <div>Functional Fitness</div>
+        <div>HYROX Conditioning</div>
+        <div>Nutrition & Diet Planning</div>
+        <div>Fitness Lifestyle Coaching</div>
+      </div>
+
+      <h3 class="sub-heading">MY QUALIFICATIONS</h3>
+
+      <ul class="qualification-list">
+        <li>5+ Years of Personal Training Experience</li>
+        <li>Professional Nutrition Course Completed</li>
+        <li>Additional Certifications – Coming Soon</li>
+      </ul>
+
+      <div class="philosophy">
+        <h3>MY FITNESS PHILOSOPHY</h3>
+        <p>
+          I believe fitness is not just about looking good;
+          it is about becoming stronger, healthier and more confident.
+          My mission is to provide personalized fitness and nutrition
+          guidance that helps individuals achieve long-term results
+          through consistency, discipline and the right approach.
+        </p>
+      </div>
+
+      <div class="founder-tagline">
+        Your Goals. My Guidance. Your Transformation.
+      </div>
+
+      <a href="#contact" class="founder-btn">
+        BOOK YOUR FREE CONSULTATION
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ==================== 3. SERVICES ==================== -->
+<section class="services-section" id="services">
+  <div class="services-container">
+
+    <div class="services-heading">
+      <span class="tag">WHAT WE OFFER</span>
+      <h2>Our <span>Services</span></h2>
+      <p>
+        Transform Your Body. Improve Your Health.
+        Build a Stronger You.
+      </p>
+      <p class="services-intro">
+        Personalized fitness, posture correction, nutrition
+        and combat training solutions designed to help
+        you achieve your goals.
+      </p>
+    </div>
+
+    <div class="services-grid">
+
+      <!-- SERVICE 1 -->
+      <div class="service-card">
+        <div class="service-number">01</div>
+        <div class="service-icon">🏋️</div>
+        <h3>Personal Training & HYROX Conditioning</h3>
+        <p>
+          One-to-one fitness coaching for men and women,
+          focused on strength, fat loss, muscle building
+          and endurance.
+        </p>
+        <ul>
+          <li>Male & Female Trainers</li>
+          <li>Personalised Workout Plans</li>
+          <li>HYROX-Specific Conditioning</li>
+          <li>Strength & Endurance Training</li>
+          <li>Weight Management</li>
+        </ul>
+        <a href="#contact" class="service-btn">
+          Book a Free Consultation →
+        </a>
+      </div>
+
+      <!-- SERVICE 2 -->
+      <div class="service-card">
+        <div class="service-number">02</div>
+        <div class="service-icon">🧘</div>
+        <h3>Posture Correction & Mobility</h3>
+        <p>
+          Improve movement quality, mobility and
+          functional strength through personalised
+          corrective exercise programs.
+        </p>
+        <ul>
+          <li>Posture Assessment & Correction</li>
+          <li>Mobility & Flexibility Training</li>
+          <li>Corrective Exercise Programs</li>
+          <li>Desk-Job Posture Support</li>
+          <li>Recovery & Injury Prevention</li>
+        </ul>
+        <p class="service-note">
+          If you have pain or an injury, please consult your doctor first.
+        </p>
+        <a href="#contact" class="service-btn">
+          Book an Assessment →
+        </a>
+      </div>
+
+      <!-- SERVICE 3 -->
+      <div class="service-card">
+        <div class="service-number">03</div>
+        <div class="service-icon">🥗</div>
+        <h3>Nutrition & Diet Planning</h3>
+        <p>
+          Science-based nutrition guidance for fitness,
+          sports performance and healthy everyday eating.
+        </p>
+        <ul>
+          <li>Sports & HYROX Nutrition</li>
+          <li>Weight Loss & Weight Gain Diets</li>
+          <li>PCOD / PCOS Lifestyle Nutrition</li>
+          <li>Thyroid-Friendly Diet Planning</li>
+          <li>Diabetes & BP-Friendly Eating</li>
+        </ul>
+        <p class="service-note">
+          For any medical condition, nutrition support is given alongside your doctor's advice.
+        </p>
+        <a href="#contact" class="service-btn">
+          Get a Diet Consultation →
+        </a>
+      </div>
+
+      <!-- SERVICE 4 -->
+      <div class="service-card">
+        <div class="service-number">04</div>
+        <div class="service-icon">🥊</div>
+        <h3>Kids Boxing & Martial Arts</h3>
+        <p>
+          Help children develop confidence, discipline
+          and physical fitness through structured
+          boxing and martial arts training.
+        </p>
+        <ul>
+          <li>Professional Black Belt Coach</li>
+          <li>Kids Boxing Training</li>
+          <li>Martial Arts Fundamentals</li>
+          <li>Self-Defence Skills</li>
+          <li>Confidence & Discipline</li>
+        </ul>
+        <a href="#contact" class="service-btn">
+          Enquire Now →
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ==================== 4. TRAINING ==================== -->
+<section class="how-we-train" id="training">
+
+  <div class="section-header">
+    <span class="subtitle">TRAIN YOUR WAY</span>
+    <h2>HOW WE TRAIN</h2>
+    <h3>Professional Fitness Coaching. Your Location. Your Goals.</h3>
+    <p>
+      At Deep Fitness, we bring professional fitness coaching directly to you.
+      Choose your preferred training location and experience personalized
+      coaching designed around your fitness goals, lifestyle and schedule.
+    </p>
+  </div>
+
+  <div class="training-options">
+
+    <div class="training-card">
+      <img src="images/home-pt.jpg" alt="Home Personal Training" onerror="this.style.visibility='hidden'">
+      <h3>Home Personal Training</h3>
+      <p>Get one-on-one personal training in the comfort and privacy of your home.</p>
+      <ul>
+        <li>Personalized Workout Programs</li>
+        <li>Weight Loss & Fat Loss</li>
+        <li>Strength & Muscle Building</li>
+        <li>Mobility & Flexibility</li>
+        <li>Posture Correction</li>
+      </ul>
+    </div>
+
+    <div class="training-card">
+      <img src="images/society-gym.jpg" alt="Society Gym Personal Training" onerror="this.style.visibility='hidden'">
+      <h3>Society Gym Personal Training</h3>
+      <p>Make the most of your residential society gym with expert personal coaching.</p>
+      <ul>
+        <li>One-on-One Trainer Supervision</li>
+        <li>Strength & Conditioning</li>
+        <li>Weight Management</li>
+        <li>Functional Fitness</li>
+        <li>Progress Tracking</li>
+      </ul>
+    </div>
+
+    <div class="training-card">
+      <img src="images/private-gym.jpg" alt="Private Gym Personal Training" onerror="this.style.visibility='hidden'">
+      <h3>Private Gym Personal Training</h3>
+      <p>Experience structured, goal-oriented training in a professional gym environment.</p>
+      <ul>
+        <li>Premium One-on-One Coaching</li>
+        <li>Strength & Muscle Building</li>
+        <li>HYROX Conditioning</li>
+        <li>Athletic Performance</li>
+        <li>Body Transformation</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="service-areas">
+    <span class="subtitle">WHERE WE TRAIN</span>
+    <h2>OUR SERVICE AREAS</h2>
+    <h3>Proudly Serving Gurgaon (Gurugram)</h3>
+    <p>
+      We provide personal training services across selected sectors,
+      apartments and residential societies in Gurgaon.
+    </p>
+
+    <div class="locations">
+      <span>Sector 82–86</span>
+      <span>Sector 88–90</span>
+      <span>Sector 89–93</span>
+      <span>Sector 95</span>
+      <span>New Gurgaon</span>
+    </div>
+
+    <p class="availability">
+      Service availability depends on trainer schedules and location.
+    </p>
+  </div>
+
+  <div class="training-cta">
+    <h2>YOUR FITNESS. YOUR SPACE. OUR EXPERTISE.</h2>
+    <p>
+      Your goals deserve personal attention. Start your transformation
+      with expert coaching and personalized fitness programs.
+    </p>
+    <a href="https://wa.me/918684816232?text=Hi%20Deep%20Fitness%2C%20mujhe%20free%20consultation%20chahiye." target="_blank" rel="noopener">
+      BOOK YOUR FREE CONSULTATION
+    </a>
+    <h4>Deep Fitness – Train Smart. Get Strong. Live Better.</h4>
+  </div>
+
+</section>
+
+<!-- ==================== 5. REVIEWS ==================== -->
+<section class="reviews-section" id="reviews">
+  <div class="rv-container">
+    <span class="tag">CLIENT EXPERIENCES</span>
+    <h2>Real People. <span>Real Progress.</span></h2>
+
+    <div class="rv-empty">
+      <h3>Client stories are coming soon</h3>
+      <p>
+        We only publish real results and reviews, and only with the
+        client's permission. Be one of our first transformations.
+      </p>
+      <a class="btn" href="#contact">START YOUR JOURNEY ↗</a>
+    </div>
+
+    <!--
+      Jab asli review mile (client ki permission ke saath), upar wale
+      <div class="rv-empty"> ... </div> block ko hata kar yeh daalo:
+
+      <div class="rv-grid">
+        <article class="rv-card">
+          <div class="stars">★★★★★</div>
+          <p>Client ka asli review yahan.</p>
+          <small>Client ka naam, sector / city</small>
+        </article>
+      </div>
+    -->
+  </div>
+</section>
+
+<!-- ==================== 6. CONTACT ==================== -->
+<section class="df-contact" id="contact">
+  <div class="df-container">
+
+    <div class="df-heading">
+      <span class="df-tag">YOUR TRANSFORMATION STARTS HERE</span>
+      <h2>Ready to Transform<br><span>Your Life?</span></h2>
+      <p>
+        Your fitness journey deserves expert guidance.
+        Book your free consultation with Deep Fitness and
+        take the first step towards a stronger, healthier you.
+      </p>
+    </div>
+
+    <div class="df-contact-grid">
+
+      <!-- LEFT CONTENT -->
+      <div class="df-contact-info">
+        <span class="df-tag">WHY CHOOSE DEEP FITNESS?</span>
+        <h3>Personalised Coaching.<br>Real Results.</h3>
+
+        <div class="df-benefit">
+          <span>01</span>
+          <div>
+            <h4>Expert Personal Training</h4>
+            <p>One-on-one coaching designed around your fitness goals.</p>
+          </div>
+        </div>
+
+        <div class="df-benefit">
+          <span>02</span>
+          <div>
+            <h4>Training That Fits Your Life</h4>
+            <p>Home PT, Society Gym PT, Private Gym and Online Coaching.</p>
+          </div>
+        </div>
+
+        <div class="df-benefit">
+          <span>03</span>
+          <div>
+            <h4>Fitness & Nutrition Guidance</h4>
+            <p>Structured workouts, nutrition support and progress tracking.</p>
+          </div>
+        </div>
+
+        <div class="df-contact-details">
+          <p><strong>Location:</strong> Gurgaon, Haryana</p>
+          <p><strong>Brand:</strong> Deep Fitness & Nutrition</p>
+          <p><strong>Consultation:</strong> Free Initial Consultation</p>
+        </div>
+      </div>
+
+      <!-- RIGHT FORM -->
+      <div class="df-form-card">
+        <div class="df-form-heading">
+          <span class="df-tag">FREE CONSULTATION</span>
+          <h3>Book Your Free Trial</h3>
+          <p>Fill in your details. Our team will contact you.</p>
+        </div>
+
+        <form id="dfTrialForm">
+
+          <label for="dfName">Full Name *</label>
+          <input id="dfName" type="text"
+            placeholder="Enter your full name" required>
+
+          <label for="dfPhone">Mobile Number *</label>
+          <input id="dfPhone" type="tel"
+            placeholder="Enter 10-digit mobile number"
+            pattern="[0-9]{10}" maxlength="10" required>
+
+          <label for="dfGoal">Your Fitness Goal *</label>
+          <select id="dfGoal" required>
+            <option value="">Select your goal</option>
+            <option>Weight Loss & Belly Fat Reduction</option>
+            <option>Muscle Gain & Body Transformation</option>
+            <option>General Fitness & Strength</option>
+            <option>Posture Correction & Mobility</option>
+            <option>HYROX & Sports Conditioning</option>
+            <option>Nutrition & Diet Consultation</option>
+            <option>Kids Boxing & Martial Arts</option>
+          </select>
+
+          <label for="dfMode">Preferred Training Mode *</label>
+          <select id="dfMode" required>
+            <option value="">Select training mode</option>
+            <option>Home Personal Training</option>
+            <option>Society Gym Personal Training</option>
+            <option>Private Gym Personal Training</option>
+            <option>Online Fitness Coaching</option>
+          </select>
+
+          <label for="dfLocation">Your Location *</label>
+          <input id="dfLocation" type="text"
+            placeholder="Sector / Society / Area" required>
+
+          <label class="df-consent">
+            <input type="checkbox" id="dfConsent" required>
+            <span>I agree to be contacted by Deep Fitness regarding my enquiry.</span>
+          </label>
+
+          <p class="df-error" id="dfError" role="alert"></p>
+
+          <button type="submit" class="df-submit">
+            BOOK MY FREE CONSULTATION →
+          </button>
+
+          <p class="df-secure">
+            Your information is used only to respond to your enquiry.
+          </p>
+        </form>
+      </div>
+    </div>
+
+    <!-- DIRECT CONTACT -->
+    <div class="df-direct">
+      <div>
+        <h3>Prefer to Talk Directly?</h3>
+        <p>Connect with Deep Fitness through WhatsApp or phone.</p>
+      </div>
+
+      <div class="df-direct-buttons">
+        <a href="https://wa.me/918684816232"
+           class="df-whatsapp" target="_blank" rel="noopener">
+          WhatsApp Us
+        </a>
+
+        <a href="tel:+918684816232" class="df-call">
+          Call Now
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="logo">DEEP <span class="accent">FITNESS</span></div>
+  <p>TRAIN SMART. LIVE STRONG.</p>
+  <p>© <span id="year"></span> Deep Fitness. All Rights Reserved.</p>
+</footer>
+
+<script>
+function toggleMenu() {
+  document.getElementById('nav').classList.toggle('active');
+}
+
+document.querySelectorAll('#nav a').forEach(function (link) {
+  link.addEventListener('click', function () {
+    document.getElementById('nav').classList.remove('active');
+  });
+});
+
+document.getElementById('year').textContent = new Date().getFullYear();
+
+document.getElementById("dfTrialForm").addEventListener("submit", function (e) {
+  e.preventDefault();
+
+  var name = document.getElementById("dfName").value.trim();
+  var phone = document.getElementById("dfPhone").value.trim();
+  var goal = document.getElementById("dfGoal").value;
+  var mode = document.getElementById("dfMode").value;
+  var location = document.getElementById("dfLocation").value.trim();
+  var consent = document.getElementById("dfConsent").checked;
+  var err = document.getElementById("dfError");
+
+  if (!/^[0-9]{10}$/.test(phone)) {
+    err.textContent = "Please enter a valid 10-digit mobile number.";
+    return;
+  }
+  if (!consent) {
+    err.textContent = "Please tick the consent box to continue.";
+    return;
+  }
+  err.textContent = "";
+
+  // Deep Fitness WhatsApp business number
+  var businessNumber = "918684816232";
+
+  var message =
+    "NEW DEEP FITNESS ENQUIRY\n\n" +
+    "Name: " + name + "\n" +
+    "Phone: " + phone + "\n" +
+    "Fitness Goal: " + goal + "\n" +
+    "Training Mode: " + mode + "\n" +
+    "Location: " + location + "\n\n" +
+    "I would like to book a free consultation.";
+
+  var url = "https://wa.me/" + businessNumber +
+    "?text=" + encodeURIComponent(message);
+
+  var w = window.open(url, "_blank");
+  if (!w) { window.location.href = url; }
+});
+</script>
+
+</body>
+</html>
